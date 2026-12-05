@@ -55,6 +55,7 @@ STREAK = STATE / "blocked_streak.txt"
 CATALOG = CACHE / "catalog.json"
 POOL = CACHE / "pool.json"
 WATCHLIST = BASE / "watchlist.txt"
+BLOCKLIST = BASE / "blocklist.txt"   # 用户词表屏蔽词；生成期即从两个榜单剔除
 LAST_DATA = CACHE / "latest.json"
 RUN_HISTORY = CACHE / "run_history.json"
 
@@ -419,6 +420,20 @@ def load_watchlist() -> list[str]:
     return out
 
 
+def load_blocklist() -> list[str]:
+    """读取用户通过 words.html 保存到仓库的屏蔽词。一行一个，# 开头为注释。"""
+    try:
+        raw = BLOCKLIST.read_text(encoding="utf-8")
+    except OSError:
+        return []
+    out = []
+    for line in raw.splitlines():
+        w = line.strip()
+        if w and not w.startswith("#"):
+            out.append(w)
+    return out
+
+
 def decorate(d: dict, catalog: "Catalog", cutoff: str, drop_pct: float,
              keep_days: int) -> dict:
     """补上「首次见到 / 历史新低 / 近期推过」三个标记。
@@ -480,13 +495,19 @@ def pick(items: list[dict], cfg: configparser.ConfigParser,
 
     cats = set(split_list(cfg.get("interest", "categories", fallback="")))
     blocks = split_list(cfg.get("interest", "block_keywords", fallback=""))
+    block_words = load_blocklist()
+
+    def hit_block_file(d: dict) -> bool:
+        title = d.get("title") or ""
+        return bool(block_words and any(w in title for w in block_words))
+
     only = split_list(cfg.get("interest", "only_keywords", fallback=""))
     min_zhi = cfg.getint("quality", "min_zhi", fallback=0)
     min_cmt = cfg.getint("quality", "min_comment", fallback=0)
     exclude = set(split_list(cfg.get("filter", "exclude_conds", fallback="")))
 
     stat = {"total": len(items), "no_discount": 0, "block_kw": 0, "only_kw": 0,
-            "category": 0, "quality": 0, "price": 0, "excluded": 0,
+            "block_file": 0, "category": 0, "quality": 0, "price": 0, "excluded": 0,
             "dedup": 0, "price_drop": 0}
 
     keep_days = cfg.getint("dedup", "days", fallback=7)
@@ -498,6 +519,9 @@ def pick(items: list[dict], cfg: configparser.ConfigParser,
     now_str = datetime.now().strftime("%Y-%m-%d %H:%M")
     for d in items:
         title = d.get("title", "")
+        if hit_block_file(d):
+            stat["block_file"] += 1
+            continue
         if blocks and any(w in title for w in blocks):
             stat["block_kw"] += 1
             continue
@@ -538,7 +562,10 @@ def pick(items: list[dict], cfg: configparser.ConfigParser,
     # 折扣榜：从 24 小时池子里筛，不是只看本次抓的。
     # 只看折扣力度，不掺「立省金额」——立省金额和原价正相关，
     # 255 元的商品打 8.6 折就省 43 元，但那压根不算力度大。
-    pool_items = pool.recent()
+    # 24 小时池里可能还有历史上次抓到的屏蔽词商品；先剔除再排序取 Top N，
+    # 这样被屏蔽的商品不占榜位，后面的商品能自然向前递补，序号也不会跳号。
+    pool_all = pool.recent()
+    pool_items = [d for d in pool_all if not hit_block_file(d)]
     for d in pool_items:
         decorate(d, catalog, cutoff, drop_pct, keep_days)
         d["_from_pool"] = True
@@ -1022,9 +1049,10 @@ def render_html(hot: list[dict], passed: list[dict], meta: dict) -> str:
     funnel = ""
     if st:
         parts = [f'数据源 {st.get("total", 0)} 条']
-        for label, key in (("黑词", "block_kw"), ("非白名单", "only_kw"),
-                           ("品类不符", "category"), ("热度不足", "quality"),
-                           ("价超限", "price"), ("已排除", "excluded")):
+        for label, key in (("词表屏蔽", "block_file"), ("黑词", "block_kw"),
+                           ("非白名单", "only_kw"), ("品类不符", "category"),
+                           ("热度不足", "quality"), ("价超限", "price"),
+                           ("已排除", "excluded")):
             if st.get(key):
                 parts.append(f'{label} −{st[key]}')
         if st.get("price_drop"):
