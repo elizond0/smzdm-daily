@@ -400,7 +400,7 @@
   "last_price": 11.29
  },
  "H:319c23ed6c8a72d6": {
-  "norm": "科尔沁牛肉筋原味100g3袋肉干肉脯",
+  "norm": "科尔沁牛肉筋孜然味100g3袋",
   "specs": [
    [
     "100",
@@ -411,16 +411,26 @@
     "袋"
    ]
   ],
-  "title": "值友专享、今日必买：科尔沁 牛肉筋 原味100g*3袋肉干肉脯",
+  "title": "科尔沁 牛肉筋 孜然味100g*3袋",
   "ids": [
-   "184101703"
+   "184101703",
+   "187575681"
   ],
-  "low": 17.46,
+  "low": 15.38,
   "first": "2026-10-19",
-  "last": "2026-10-19",
-  "hits": 2,
+  "last": "2026-12-10",
+  "hits": 3,
   "push_date": null,
-  "push_price": null
+  "push_price": null,
+  "low_date": "2026-12-10",
+  "high": 15.38,
+  "url": "https://www.smzdm.com/p/187575681/",
+  "mall": "京东",
+  "category": "食品生鲜",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p5/",
+  "last_price": 15.38,
+  "last_origin": 36.9,
+  "low_disc": 41.7
  },
  "H:03bbda88031fb777": {
   "norm": "佳农厄瓜多尔进口大把蕉4斤",
@@ -4485,25 +4495,26 @@
  "H:5cbd5c49684b78bf": {
   "norm": "1号会员店新西兰散养原切羔羊肉卷2斤",
   "specs": [],
-  "title": "今日必买：1号会员店 新西兰散养原切羔羊肉卷 2斤",
+  "title": "1号会员店 新西兰散养原切羔羊肉卷 2斤",
   "ids": [
    "184437323",
    "184733521",
    "184936524",
    "186132028",
    "186765175",
-   "187045352"
+   "187045352",
+   "187543763"
   ],
   "low": 61.53,
   "first": "2026-10-21",
-  "last": "2026-12-01",
-  "hits": 36,
+  "last": "2026-12-10",
+  "hits": 37,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/187045352/",
+  "url": "https://www.smzdm.com/p/187543763/",
   "mall": "京东",
   "category": "食品生鲜",
-  "last_price": 64.93,
+  "last_price": 65.93,
   "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p2/",
   "high": 65.93,
   "low_date": "2026-11-15",
@@ -13676,7 +13687,7 @@
   "low_date": "2026-11-08"
  },
  "H:3f978320d6d79e64": {
-  "norm": "特仑苏有机纯牛奶200ml24盒",
+  "norm": "特仑苏有机纯牛奶200ml24盒超市整箱优质蛋白营养",
   "specs": [
    [
     "200",
@@ -13687,24 +13698,25 @@
     "盒"
    ]
   ],
-  "title": "特仑苏 有机纯牛奶 200ml＊24盒",
+  "title": "特仑苏 有机纯牛奶200ml×24盒超市整箱优质蛋白营养",
   "ids": [
    "184671378",
    "185001699",
    "185442788",
-   "187294681"
+   "187294681",
+   "187576583"
   ],
   "low": 15.8,
   "first": "2026-10-24",
-  "last": "2026-12-05",
-  "hits": 6,
+  "last": "2026-12-10",
+  "hits": 7,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/187294681/",
+  "url": "https://www.smzdm.com/p/187576583/",
   "mall": "天猫超市",
   "category": "食品生鲜",
-  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p1/",
-  "last_price": 22.31,
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p2/",
+  "last_price": 23.89,
   "last_origin": 130.0,
   "low_disc": 12.2,
   "low_date": "2026-10-30",
@@ -17482,27 +17494,33 @@
   "low_disc": null
  },
  "H:906be2b3268958db": {
-  "norm": "1号会员店内蒙锡林郭勒散养羔羊小腿块24斤",
-  "specs": [],
-  "title": "今日必买：1号会员店 内蒙锡林郭勒散养羔羊小腿块 2.4斤",
+  "norm": "1号会员店内蒙锡林郭勒散养羔羊小腿块12kg",
+  "specs": [
+   [
+    "12",
+    "kg"
+   ]
+  ],
+  "title": "1号会员店 内蒙锡林郭勒散养羔羊小腿块 1.2kg",
   "ids": [
    "184733482",
    "184936403",
    "186132030",
    "186765136",
-   "187045327"
+   "187045327",
+   "187543274"
   ],
   "low": 61.93,
   "first": "2026-10-26",
-  "last": "2026-12-01",
-  "hits": 10,
+  "last": "2026-12-10",
+  "hits": 11,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/187045327/",
+  "url": "https://www.smzdm.com/p/187543274/",
   "mall": "京东",
   "category": "其他",
-  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p4/",
-  "last_price": 64.93,
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p2/",
+  "last_price": 65.93,
   "last_origin": 149.9,
   "low_disc": 43.3,
   "low_date": "2026-10-29",
@@ -24486,21 +24504,22 @@
    "186098620",
    "186531576",
    "186946319",
-   "187387060"
+   "187387060",
+   "187570043"
   ],
   "low": 12.8,
   "low_date": "2026-12-07",
   "high": 12.9,
   "first": "2026-10-28",
-  "last": "2026-12-07",
-  "hits": 5,
+  "last": "2026-12-10",
+  "hits": 6,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/187387060/",
+  "url": "https://www.smzdm.com/p/187570043/",
   "mall": "京东",
   "category": "食品生鲜",
   "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p4/",
-  "last_price": 12.8,
+  "last_price": 12.9,
   "last_origin": 29.9,
   "low_disc": 43.1
  },
@@ -27679,32 +27698,33 @@
   "low_disc": null
  },
  "H:1591bc899894e087": {
-  "norm": "美津浓RacerS中性跑鞋D1GH223502",
+  "norm": "美津浓RacerS跑鞋D1GH223502",
   "specs": [
    [
     "1",
     "g"
    ]
   ],
-  "title": "88VIP：美津浓 Racer S 中性跑鞋 D1GH223502",
+  "title": "美津浓 Racer S 跑鞋 D1GH223502",
   "ids": [
-   "184905449"
+   "184905449",
+   "187570574"
   ],
   "low": 235.76,
   "low_date": "2026-10-29",
   "high": 235.76,
   "first": "2026-10-29",
-  "last": "2026-10-29",
-  "hits": 1,
+  "last": "2026-12-10",
+  "hits": 2,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/184905449/",
+  "url": "https://www.smzdm.com/p/187570574/",
   "mall": "天猫精选",
   "category": "其他",
   "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p5/",
   "last_price": 235.76,
-  "last_origin": null,
-  "low_disc": null
+  "last_origin": 618.0,
+  "low_disc": 38.1
  },
  "H:cb53c3febc81f070": {
   "norm": "酷态科10号电能基站120W快充桌面充电站AVS动态快充适用18ProDuo",
@@ -33888,25 +33908,26 @@
  "H:292d4e2c8456409a": {
   "norm": "月盛斋原切去骨牛肋条肉净重2斤生鲜牛肉源头直发",
   "specs": [],
-  "title": "今日必买：月盛斋 原切去骨牛肋条肉净重2斤 生鲜牛肉 源头直发",
+  "title": "月盛斋 原切去骨牛肋条肉净重2斤 生鲜牛肉 源头直发",
   "ids": [
-   "185127867"
+   "185127867",
+   "187572405"
   ],
   "low": 55.91,
   "low_date": "2026-11-01",
-  "high": 55.91,
+  "high": 59.9,
   "first": "2026-11-01",
-  "last": "2026-11-01",
-  "hits": 1,
+  "last": "2026-12-10",
+  "hits": 2,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/185127867/",
+  "url": "https://www.smzdm.com/p/187572405/",
   "mall": "京东",
   "category": "食品生鲜",
-  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p5/",
-  "last_price": 55.91,
-  "last_origin": 59.9,
-  "low_disc": 93.3
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p4/",
+  "last_price": 59.9,
+  "last_origin": 79.9,
+  "low_disc": 75.0
  },
  "H:4637a02c455dc081": {
   "norm": "奥利奥双心脆威化饼干192g草莓口味",
@@ -37495,27 +37516,28 @@
   "low_disc": null
  },
  "H:965c9d24f2788956": {
-  "norm": "迈乐FREEHIKER专业户外登山鞋男女防滑耐磨运动徒步鞋",
+  "norm": "迈乐FREEHIKER男女专业户外登山鞋防滑耐磨运动徒步鞋",
   "specs": [],
-  "title": "迈乐 FREE HIKER专业户外登山鞋男女防滑耐磨运动徒步鞋",
+  "title": "迈乐 FREE HIKER男女专业户外登山鞋防滑耐磨运动徒步鞋",
   "ids": [
-   "185298050"
+   "185298050",
+   "187569621"
   ],
-  "low": 274.0,
-  "low_date": "2026-11-03",
+  "low": 160.81,
+  "low_date": "2026-12-10",
   "high": 274.0,
   "first": "2026-11-03",
-  "last": "2026-11-03",
-  "hits": 1,
+  "last": "2026-12-10",
+  "hits": 2,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/185298050/",
+  "url": "https://www.smzdm.com/p/187569621/",
   "mall": "天猫精选",
   "category": "其他",
   "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p1/",
-  "last_price": 274.0,
-  "last_origin": 670.0,
-  "low_disc": 40.9
+  "last_price": 160.81,
+  "last_origin": 790.0,
+  "low_disc": 20.4
  },
  "H:0ff621d2682b2d55": {
   "norm": "可悠然新款沐浴露进口香氛滋润美肌保湿沐浴液550ml",
@@ -47644,8 +47666,8 @@
   "low_date": "2026-12-09",
   "high": 6.6,
   "first": "2026-11-07",
-  "last": "2026-12-09",
-  "hits": 17,
+  "last": "2026-12-10",
+  "hits": 18,
   "push_date": null,
   "push_price": null,
   "url": "https://www.smzdm.com/p/187422486/",
@@ -48300,24 +48322,25 @@
     "片"
    ]
   ],
-  "title": "今日必买：鲜京采 俄罗斯深海狭鳕鱼柳净重2斤 （10-12片）鱼类",
+  "title": "鲜京采 俄罗斯深海狭鳕鱼柳净重2斤 （10-12片）鱼类",
   "ids": [
    "185469284",
-   "186129590"
+   "186129590",
+   "187544407"
   ],
   "low": 51.98,
   "low_date": "2026-11-14",
-  "high": 51.99,
+  "high": 52.0,
   "first": "2026-11-07",
-  "last": "2026-11-18",
-  "hits": 15,
+  "last": "2026-12-10",
+  "hits": 16,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/186129590/",
+  "url": "https://www.smzdm.com/p/187544407/",
   "mall": "京东",
   "category": "食品生鲜",
   "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p1/",
-  "last_price": 51.98,
+  "last_price": 52.0,
   "last_origin": null,
   "low_disc": null
  },
@@ -62276,20 +62299,21 @@
    "186666522",
    "186803900",
    "187336514",
-   "187441507"
+   "187441507",
+   "187575995"
   ],
   "low": 97.93,
   "low_date": "2026-11-14",
   "high": 97.93,
   "first": "2026-11-14",
-  "last": "2026-12-07",
-  "hits": 7,
+  "last": "2026-12-10",
+  "hits": 8,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/187441507/",
+  "url": "https://www.smzdm.com/p/187575995/",
   "mall": "拼多多",
   "category": "电脑数码",
-  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p1/",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p4/",
   "last_price": 97.93,
   "last_origin": 139.9,
   "low_disc": 70.0
@@ -63907,23 +63931,24 @@
     "g"
    ]
   ],
-  "title": "1号会员店 5.0g乳蛋白低脂纯牛奶 200ml*24瓶",
+  "title": "今日必买：1号会员店 5.0g乳蛋白低脂纯牛奶 200ml*24瓶",
   "ids": [
    "186086325",
-   "187427368"
+   "187427368",
+   "187555219"
   ],
   "low": 51.95,
   "low_date": "2026-11-15",
   "high": 51.95,
   "first": "2026-11-15",
-  "last": "2026-12-07",
-  "hits": 4,
+  "last": "2026-12-10",
+  "hits": 5,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/187427368/",
+  "url": "https://www.smzdm.com/p/187555219/",
   "mall": "京东",
   "category": "食品生鲜",
-  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p5/",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p2/",
   "last_price": 51.95,
   "last_origin": null,
   "low_disc": null
@@ -66355,29 +66380,30 @@
   "low_disc": 64.8
  },
  "H:1644b31c3c23504d": {
-  "norm": "好丽友呀土豆薯条番茄酱味130g",
+  "norm": "好丽友呀土豆薯条超值装番茄酱味130g",
   "specs": [
    [
     "130",
     "g"
    ]
   ],
-  "title": "好丽友 呀！土豆 薯条 番茄酱味 130g",
+  "title": "好丽友 呀！土豆 薯条 超值装 番茄酱味 130g",
   "ids": [
-   "186090195"
+   "186090195",
+   "187514371"
   ],
   "low": 5.23,
   "low_date": "2026-11-16",
   "high": 5.23,
   "first": "2026-11-16",
-  "last": "2026-11-16",
-  "hits": 1,
+  "last": "2026-12-10",
+  "hits": 2,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/186090195/",
+  "url": "https://www.smzdm.com/p/187514371/",
   "mall": "京东",
   "category": "食品生鲜",
-  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p5/",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p4/",
   "last_price": 5.23,
   "last_origin": null,
   "low_disc": null
@@ -66702,9 +66728,9 @@
   "low_disc": 66.2
  },
  "H:d092409bc9eebf4a": {
-  "norm": "中兴AX3000TWiFi6千兆无线路由器",
+  "norm": "中兴AX3000T满血WiFi6千兆无线路由器",
   "specs": [],
-  "title": "中兴 AX3000T WiFi6 千兆无线路由器",
+  "title": "中兴 AX3000T 满血WiFi6 千兆无线路由器",
   "ids": [
    "186199826",
    "186489696",
@@ -66713,21 +66739,22 @@
    "186932297",
    "187004446",
    "187292959",
-   "187360136"
+   "187360136",
+   "187570931"
   ],
   "low": 87.43,
   "low_date": "2026-11-16",
   "high": 105.84,
   "first": "2026-11-16",
-  "last": "2026-12-06",
-  "hits": 11,
+  "last": "2026-12-10",
+  "hits": 12,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/187360136/",
+  "url": "https://www.smzdm.com/p/187570931/",
   "mall": "拼多多",
   "category": "电脑数码",
-  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p1/",
-  "last_price": 87.43,
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p3/",
+  "last_price": 93.68,
   "last_origin": 124.9,
   "low_disc": 55.0
  },
@@ -70534,23 +70561,24 @@
     "g"
    ]
   ],
-  "title": "良品铺子 全麦椰香红豆卷800g",
+  "title": "良品铺子 全麦椰香红豆卷 800g",
   "ids": [
    "186279322",
-   "186625958"
+   "186625958",
+   "187416699"
   ],
   "low": 13.8,
   "low_date": "2026-11-25",
   "high": 13.9,
   "first": "2026-11-18",
-  "last": "2026-11-28",
-  "hits": 15,
+  "last": "2026-12-10",
+  "hits": 16,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/186625958/",
+  "url": "https://www.smzdm.com/p/187416699/",
   "mall": "京东",
   "category": "其他",
-  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p2/",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p5/",
   "last_price": 13.8,
   "last_origin": 21.9,
   "low_disc": 63.0
@@ -70960,27 +70988,28 @@
   "low_disc": null
  },
  "H:8769dc6e683ce354": {
-  "norm": "坚果星球沃隆坚果星球混合坚果六种坚果450g买一送一",
+  "norm": "沃隆坚果星球混合纯坚果450g买一送一",
   "specs": [
    [
     "450",
     "g"
    ]
   ],
-  "title": "坚果星球 沃隆坚果星球 混合坚果 六种坚果 450g 买一送一",
+  "title": "沃隆 坚果星球混合纯坚果450g（买一送一）",
   "ids": [
    "186213644",
-   "186613326"
+   "186613326",
+   "187509667"
   ],
   "low": 69.9,
   "low_date": "2026-11-18",
   "high": 69.9,
   "first": "2026-11-18",
-  "last": "2026-11-25",
-  "hits": 4,
+  "last": "2026-12-10",
+  "hits": 5,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/186613326/",
+  "url": "https://www.smzdm.com/p/187509667/",
   "mall": "京东",
   "category": "食品生鲜",
   "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p5/",
@@ -72484,26 +72513,27 @@
   "low_disc": 66.4
  },
  "H:b7d83e6a26c71d18": {
-  "norm": "酷态科CP24充电宝电芯20000毫安容量自带线",
+  "norm": "酷态科CP24充电宝电芯20000毫安容量自带线适用苹果",
   "specs": [],
-  "title": "今日必买：酷态科 CP24充电宝 电芯20000毫安容量自带线",
+  "title": "酷态科 CP24充电宝 电芯20000毫安容量 自带线 适用苹果",
   "ids": [
    "186366164",
-   "187529512"
+   "187529512",
+   "187574476"
   ],
-  "low": 58.24,
-  "low_date": "2026-12-09",
+  "low": 56.14,
+  "low_date": "2026-12-10",
   "high": 71.93,
   "first": "2026-11-19",
-  "last": "2026-12-09",
-  "hits": 2,
+  "last": "2026-12-10",
+  "hits": 3,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/187529512/",
+  "url": "https://www.smzdm.com/p/187574476/",
   "mall": "拼多多",
   "category": "电脑数码",
   "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p1/",
-  "last_price": 58.24,
+  "last_price": 56.14,
   "last_origin": 92.9,
   "low_disc": 62.7
  },
@@ -72836,7 +72866,7 @@
   "low_disc": 71.8
  },
  "H:11953f20a820a04b": {
-  "norm": "雪碧可口可乐CocaCola雪碧柠檬味汽水碳酸饮料500ml24瓶",
+  "norm": "可口可乐雪碧柠檬味汽水碳酸饮料500ml24瓶零脂",
   "specs": [
    [
     "24",
@@ -72847,25 +72877,26 @@
     "ml"
    ]
   ],
-  "title": "雪碧 可口可乐（Coca-Cola）雪碧 柠檬味 汽水 碳酸饮料 500ml*24瓶",
+  "title": "可口可乐 雪碧 柠檬味 汽水 碳酸饮料 500ml*24瓶零脂",
   "ids": [
-   "186374013"
+   "186374013",
+   "187572768"
   ],
-  "low": 25.0,
-  "low_date": "2026-11-19",
+  "low": 15.0,
+  "low_date": "2026-12-10",
   "high": 25.0,
   "first": "2026-11-19",
-  "last": "2026-11-19",
-  "hits": 1,
+  "last": "2026-12-10",
+  "hits": 2,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/186374013/",
+  "url": "https://www.smzdm.com/p/187572768/",
   "mall": "京东",
   "category": "食品生鲜",
-  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p4/",
-  "last_price": 25.0,
-  "last_origin": null,
-  "low_disc": null
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p3/",
+  "last_price": 15.0,
+  "last_origin": 18.0,
+  "low_disc": 83.3
  },
  "H:f54b48aaa6a51225": {
   "norm": "卫龙辣条零食大礼包360g",
@@ -76254,8 +76285,8 @@
   "low_date": "2026-12-07",
   "high": 109.99,
   "first": "2026-11-21",
-  "last": "2026-12-09",
-  "hits": 16,
+  "last": "2026-12-10",
+  "hits": 17,
   "push_date": null,
   "push_price": null,
   "url": "https://www.smzdm.com/p/187418364/",
@@ -78587,29 +78618,30 @@
   "low_disc": 11.3
  },
  "H:0ee54a4bed8e1152": {
-  "norm": "鲁禧海岸智利车厘子进口樱桃礼盒装4斤净重大果1J级2628mm",
+  "norm": "鲁禧海岸智利车厘子水果礼盒送礼5斤净重大果1J级2628mm",
   "specs": [],
-  "title": "鲁禧海岸 智利车厘子 进口樱桃 礼盒装4斤(净重) 大果1J级26-28mm",
+  "title": "鲁禧海岸 智利车厘子 水果礼盒 送礼 5斤(净重) 大果1J级26-28mm",
   "ids": [
    "186539742",
    "186758202",
    "186939486",
    "187283378",
-   "187507663"
+   "187507663",
+   "187567084"
   ],
   "low": 79.9,
   "low_date": "2026-12-09",
   "high": 99.9,
   "first": "2026-11-22",
-  "last": "2026-12-09",
-  "hits": 6,
+  "last": "2026-12-10",
+  "hits": 7,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/187507663/",
+  "url": "https://www.smzdm.com/p/187567084/",
   "mall": "京东",
-  "category": "其他",
+  "category": "食品生鲜",
   "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p3/",
-  "last_price": 79.9,
+  "last_price": 99.9,
   "last_origin": null,
   "low_disc": null
  },
@@ -78618,20 +78650,21 @@
   "specs": [],
   "title": "MOMO 高品质100%纯棉男士长袖翻领polo衫男春秋休闲商务t恤男",
   "ids": [
-   "186537938"
+   "186537938",
+   "187572629"
   ],
   "low": 79.9,
   "low_date": "2026-11-22",
   "high": 79.9,
   "first": "2026-11-22",
-  "last": "2026-11-22",
-  "hits": 1,
+  "last": "2026-12-10",
+  "hits": 2,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/186537938/",
+  "url": "https://www.smzdm.com/p/187572629/",
   "mall": "京东",
   "category": "其他",
-  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p2/",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p4/",
   "last_price": 79.9,
   "last_origin": null,
   "low_disc": null
@@ -82859,30 +82892,31 @@
   "low_disc": 36.7
  },
  "H:cc3521115dca5c36": {
-  "norm": "乐事超值分享系列意大利香浓红烩味135g",
+  "norm": "乐事超值分享系列马铃薯片意大利香浓红烩味135g",
   "specs": [
    [
     "135",
     "g"
    ]
   ],
-  "title": "乐事 超值分享系列 意大利香浓红烩味 135g",
+  "title": "乐事 超值分享系列 马铃薯片 意大利香浓红烩味 135g",
   "ids": [
-   "186631200"
+   "186631200",
+   "187395613"
   ],
   "low": 0.43,
   "low_date": "2026-11-24",
-  "high": 0.43,
+  "high": 6.04,
   "first": "2026-11-24",
-  "last": "2026-11-28",
-  "hits": 6,
+  "last": "2026-12-10",
+  "hits": 7,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/186631200/",
+  "url": "https://www.smzdm.com/p/187395613/",
   "mall": "京东",
-  "category": "其他",
-  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p4/",
-  "last_price": 0.43,
+  "category": "食品生鲜",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p5/",
+  "last_price": 6.04,
   "last_origin": null,
   "low_disc": null
  },
@@ -83562,23 +83596,24 @@
  "H:654a8c594df074cf": {
   "norm": "英氏儿童内搭校服神器羊毛五层加厚",
   "specs": [],
-  "title": "今日必买：英氏 儿童内搭校服神器 羊毛五层加厚",
+  "title": "英氏 儿童内搭校服神器 羊毛五层加厚",
   "ids": [
    "186706245",
-   "186773107"
+   "186773107",
+   "187558884"
   ],
   "low": 64.5,
   "low_date": "2026-11-25",
   "high": 79.5,
   "first": "2026-11-25",
-  "last": "2026-11-27",
-  "hits": 2,
+  "last": "2026-12-10",
+  "hits": 3,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/186773107/",
+  "url": "https://www.smzdm.com/p/187558884/",
   "mall": "京东",
   "category": "其他",
-  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p4/",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p3/",
   "last_price": 79.5,
   "last_origin": 159.0,
   "low_disc": 50.0
@@ -88502,32 +88537,33 @@
   "low_disc": null
  },
  "H:70003f2e58c75041": {
-  "norm": "思念0蔗糖大黄米黑芝麻汤圆400g33个",
+  "norm": "思念0蔗糖大黄米黑芝麻汤圆400g",
   "specs": [
    [
     "400",
     "g"
    ]
   ],
-  "title": "思念 0蔗糖大黄米黑芝麻汤圆 400g（33个）",
+  "title": "思念 0蔗糖大黄米黑芝麻汤圆400g",
   "ids": [
-   "186795061"
+   "186795061",
+   "187470644"
   ],
   "low": 7.81,
   "low_date": "2026-11-28",
-  "high": 7.81,
+  "high": 7.9,
   "first": "2026-11-28",
-  "last": "2026-11-28",
-  "hits": 1,
+  "last": "2026-12-10",
+  "hits": 2,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/186795061/",
+  "url": "https://www.smzdm.com/p/187470644/",
   "mall": "京东",
   "category": "食品生鲜",
-  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p4/",
-  "last_price": 7.81,
-  "last_origin": null,
-  "low_disc": null
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p5/",
+  "last_price": 7.9,
+  "last_origin": 16.9,
+  "low_disc": 46.7
  },
  "H:cb7f5b3fe50e28e8": {
   "norm": "嘉顿威化饼干巧克力味200g",
@@ -92469,17 +92505,18 @@
   "ids": [
    "186995769",
    "187284517",
-   "187383287"
+   "187383287",
+   "187566816"
   ],
   "low": 39.9,
   "low_date": "2026-11-30",
   "high": 39.9,
   "first": "2026-11-30",
-  "last": "2026-12-07",
-  "hits": 3,
+  "last": "2026-12-10",
+  "hits": 4,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/187383287/",
+  "url": "https://www.smzdm.com/p/187566816/",
   "mall": "京东",
   "category": "食品生鲜",
   "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p2/",
@@ -94074,30 +94111,31 @@
   "low_disc": 39.1
  },
  "H:69e7c2778b5c6aad": {
-  "norm": "乐事马铃薯片黄瓜味135g",
+  "norm": "乐事马铃薯片多口味135g",
   "specs": [
    [
     "135",
     "g"
    ]
   ],
-  "title": "乐事 马铃薯片 黄瓜味 135g",
+  "title": "乐事 马铃薯片 多口味 135g",
   "ids": [
    "186854971",
-   "187375996"
+   "187375996",
+   "187416855"
   ],
   "low": 6.04,
   "low_date": "2026-11-30",
   "high": 6.04,
   "first": "2026-11-30",
-  "last": "2026-12-09",
-  "hits": 4,
+  "last": "2026-12-10",
+  "hits": 5,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/187375996/",
+  "url": "https://www.smzdm.com/p/187416855/",
   "mall": "京东",
   "category": "食品生鲜",
-  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p3/",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p4/",
   "last_price": 6.04,
   "last_origin": null,
   "low_disc": null
@@ -95721,25 +95759,26 @@
     "g"
    ]
   ],
-  "title": "88VIP、今日必买：桃李 面包组合520g",
+  "title": "桃李 面包组合520g",
   "ids": [
-   "187019660"
+   "187019660",
+   "187539343"
   ],
   "low": 8.9,
   "low_date": "2026-12-02",
   "high": 8.9,
   "first": "2026-12-02",
-  "last": "2026-12-02",
-  "hits": 1,
+  "last": "2026-12-10",
+  "hits": 2,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/187019660/",
+  "url": "https://www.smzdm.com/p/187539343/",
   "mall": "天猫精选",
   "category": "食品生鲜",
-  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p5/",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p1/",
   "last_price": 8.9,
-  "last_origin": null,
-  "low_disc": null
+  "last_origin": 35.9,
+  "low_disc": 24.8
  },
  "H:9a2a8d9f76e4c6d6": {
   "norm": "百事可乐纯果乐饮料250ml24盒整箱装",
@@ -96668,20 +96707,21 @@
   ],
   "title": "良品铺子 坚果车轮面包(原味) 500g",
   "ids": [
-   "187109653"
+   "187109653",
+   "187416661"
   ],
   "low": 13.8,
   "low_date": "2026-12-04",
   "high": 13.8,
   "first": "2026-12-04",
-  "last": "2026-12-05",
-  "hits": 2,
+  "last": "2026-12-10",
+  "hits": 3,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/187109653/",
+  "url": "https://www.smzdm.com/p/187416661/",
   "mall": "京东",
   "category": "食品生鲜",
-  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p4/",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p5/",
   "last_price": 13.8,
   "last_origin": 19.9,
   "low_disc": 69.3
@@ -100878,29 +100918,30 @@
   "low_disc": 63.4
  },
  "H:91b641cd9ebbb3a2": {
-  "norm": "好丽友好多鱼蘑古力果滋果心饼干果冻大容量任选3370g",
+  "norm": "售罄好丽友蘑古力好多鱼果滋果心饼干软糖大容量任选3370g",
   "specs": [
    [
     "3370",
     "g"
    ]
   ],
-  "title": "好丽友 好多鱼/蘑古力/果滋果心 饼干果冻 大容量 任选 33-70g",
+  "title": "售罄 好丽友 蘑古力/好多鱼/果滋果心 饼干软糖 大容量 任选 33-70g",
   "ids": [
-   "187366715"
+   "187366715",
+   "187545501"
   ],
   "low": 2.6,
   "low_date": "2026-12-06",
   "high": 2.6,
   "first": "2026-12-06",
-  "last": "2026-12-06",
-  "hits": 1,
+  "last": "2026-12-10",
+  "hits": 2,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/187366715/",
+  "url": "https://www.smzdm.com/p/187545501/",
   "mall": "京东",
   "category": "食品生鲜",
-  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p5/",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p2/",
   "last_price": 2.6,
   "last_origin": null,
   "low_disc": null
@@ -103604,23 +103645,24 @@
     "只"
    ]
   ],
-  "title": "今日必买：思念 草原牛肉大葱水饺 1kg 约60只",
+  "title": "思念 草原牛肉大葱水饺1kg约60只",
   "ids": [
-   "187425840"
+   "187425840",
+   "187570029"
   ],
   "low": 13.9,
   "low_date": "2026-12-07",
-  "high": 13.9,
+  "high": 13.91,
   "first": "2026-12-07",
-  "last": "2026-12-07",
-  "hits": 1,
+  "last": "2026-12-10",
+  "hits": 2,
   "push_date": null,
   "push_price": null,
-  "url": "https://www.smzdm.com/p/187425840/",
+  "url": "https://www.smzdm.com/p/187570029/",
   "mall": "京东",
   "category": "食品生鲜",
   "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p3/",
-  "last_price": 13.9,
+  "last_price": 13.91,
   "last_origin": null,
   "low_disc": null
  },
@@ -103872,8 +103914,8 @@
   "low_date": "2026-12-07",
   "high": 11.35,
   "first": "2026-12-07",
-  "last": "2026-12-09",
-  "hits": 2,
+  "last": "2026-12-10",
+  "hits": 3,
   "push_date": null,
   "push_price": null,
   "url": "https://www.smzdm.com/p/187430058/",
@@ -104242,8 +104284,8 @@
   "low_date": "2026-12-09",
   "high": 43.99,
   "first": "2026-12-08",
-  "last": "2026-12-09",
-  "hits": 3,
+  "last": "2026-12-10",
+  "hits": 4,
   "push_date": null,
   "push_price": null,
   "url": "https://www.smzdm.com/p/187474660/",
@@ -104419,8 +104461,8 @@
   "low_date": "2026-12-08",
   "high": 49.99,
   "first": "2026-12-08",
-  "last": "2026-12-09",
-  "hits": 3,
+  "last": "2026-12-10",
+  "hits": 4,
   "push_date": null,
   "push_price": null,
   "url": "https://www.smzdm.com/p/187475024/",
@@ -104694,8 +104736,8 @@
   "low_date": "2026-12-09",
   "high": 29.9,
   "first": "2026-12-09",
-  "last": "2026-12-09",
-  "hits": 2,
+  "last": "2026-12-10",
+  "hits": 3,
   "push_date": null,
   "push_price": null,
   "url": "https://www.smzdm.com/p/187500569/",
@@ -104768,14 +104810,14 @@
   "low_date": "2026-12-09",
   "high": 49.9,
   "first": "2026-12-09",
-  "last": "2026-12-09",
-  "hits": 2,
+  "last": "2026-12-10",
+  "hits": 3,
   "push_date": null,
   "push_price": null,
   "url": "https://www.smzdm.com/p/187491389/",
   "mall": "京东",
   "category": "其他",
-  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p2/",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p1/",
   "last_price": 49.9,
   "last_origin": null,
   "low_disc": null
@@ -104796,14 +104838,14 @@
   "low_date": "2026-12-09",
   "high": 5.45,
   "first": "2026-12-09",
-  "last": "2026-12-09",
-  "hits": 1,
+  "last": "2026-12-10",
+  "hits": 2,
   "push_date": null,
   "push_price": null,
   "url": "https://www.smzdm.com/p/187433104/",
   "mall": "天猫超市",
   "category": "食品生鲜",
-  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p2/",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p1/",
   "last_price": 5.45,
   "last_origin": 14.9,
   "low_disc": 36.6
@@ -104992,14 +105034,14 @@
   "low_date": "2026-12-09",
   "high": 1.9,
   "first": "2026-12-09",
-  "last": "2026-12-09",
-  "hits": 1,
+  "last": "2026-12-10",
+  "hits": 2,
   "push_date": null,
   "push_price": null,
   "url": "https://www.smzdm.com/p/187417421/",
   "mall": "天猫精选",
   "category": "食品生鲜",
-  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p3/",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p2/",
   "last_price": 1.9,
   "last_origin": 9.29,
   "low_disc": 20.5
@@ -105366,14 +105408,14 @@
   "low_date": "2026-12-09",
   "high": 7.9,
   "first": "2026-12-09",
-  "last": "2026-12-09",
-  "hits": 1,
+  "last": "2026-12-10",
+  "hits": 2,
   "push_date": null,
   "push_price": null,
   "url": "https://www.smzdm.com/p/187424805/",
   "mall": "京东",
   "category": "食品生鲜",
-  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p4/",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p3/",
   "last_price": 7.9,
   "last_origin": null,
   "low_disc": null
@@ -105717,7 +105759,7 @@
     "g"
    ]
   ],
-  "title": "三只松鼠 零食猪肉脯量贩装 100g*3",
+  "title": "今日必买：三只松鼠 零食猪肉脯量贩装 100g*3",
   "ids": [
    "187549210"
   ],
@@ -105725,14 +105767,14 @@
   "low_date": "2026-12-09",
   "high": 11.12,
   "first": "2026-12-09",
-  "last": "2026-12-09",
-  "hits": 1,
+  "last": "2026-12-10",
+  "hits": 2,
   "push_date": null,
   "push_price": null,
   "url": "https://www.smzdm.com/p/187549210/",
   "mall": "天猫超市",
   "category": "食品生鲜",
-  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p3/",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p1/",
   "last_price": 11.12,
   "last_origin": 26.9,
   "low_disc": 41.3
@@ -105836,14 +105878,14 @@
   "low_date": "2026-12-09",
   "high": 199.0,
   "first": "2026-12-09",
-  "last": "2026-12-09",
-  "hits": 1,
+  "last": "2026-12-10",
+  "hits": 2,
   "push_date": null,
   "push_price": null,
   "url": "https://www.smzdm.com/p/187538287/",
   "mall": "京东",
   "category": "食品生鲜",
-  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p4/",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p1/",
   "last_price": 199.0,
   "last_origin": null,
   "low_disc": null
@@ -106261,5 +106303,1061 @@
   "last_price": 26.24,
   "last_origin": null,
   "low_disc": null
+ },
+ "H:84e7114924d91076": {
+  "norm": "鲜京采惠选巴西原切牛肋肉净重2斤牛胸腹部位肋条肉炖煮",
+  "specs": [],
+  "title": "鲜京采 惠选 巴西原切牛肋肉净重2斤 牛胸腹部位肋条肉 炖煮",
+  "ids": [
+   "187560912"
+  ],
+  "low": 56.9,
+  "low_date": "2026-12-10",
+  "high": 56.9,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187560912/",
+  "mall": "京东",
+  "category": "其他",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p1/",
+  "last_price": 56.9,
+  "last_origin": null,
+  "low_disc": null
+ },
+ "H:c4beac7042533e1c": {
+  "norm": "迈乐男女中帮登山徒步鞋",
+  "specs": [],
+  "title": "迈乐 男女中帮登山徒步鞋",
+  "ids": [
+   "187570463"
+  ],
+  "low": 221.98,
+  "low_date": "2026-12-10",
+  "high": 221.98,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187570463/",
+  "mall": "天猫精选",
+  "category": "其他",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p2/",
+  "last_price": 221.98,
+  "last_origin": 990.0,
+  "low_disc": 22.4
+ },
+ "H:a625b896b8c3e7d7": {
+  "norm": "京鲜生陕西富平流心柿饼净重1080g单果40g2327粒",
+  "specs": [
+   [
+    "1080",
+    "g"
+   ],
+   [
+    "40",
+    "g"
+   ]
+  ],
+  "title": "京鲜生 陕西富平流心柿饼 净重1080g 单果40g+ 23-27粒",
+  "ids": [
+   "187542365"
+  ],
+  "low": 39.9,
+  "low_date": "2026-12-10",
+  "high": 39.9,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187542365/",
+  "mall": "京东",
+  "category": "其他",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p2/",
+  "last_price": 39.9,
+  "last_origin": 56.9,
+  "low_disc": 70.1
+ },
+ "H:59b21ab2ed310018": {
+  "norm": "玖原农珍进口智利车厘子5斤净重铂金果JJ级超大果2830mm",
+  "specs": [],
+  "title": "今日必买：玖原农珍 进口智利车厘子5斤(净重) 铂金果JJ级超大果28-30mm",
+  "ids": [
+   "187572108"
+  ],
+  "low": 88.0,
+  "low_date": "2026-12-10",
+  "high": 88.0,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187572108/",
+  "mall": "京东",
+  "category": "其他",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p2/",
+  "last_price": 88.0,
+  "last_origin": 149.8,
+  "low_disc": 58.7
+ },
+ "H:e223dce1732228c7": {
+  "norm": "涝河桥供港宁夏滩羊原切羊杂净重1斤袋火锅煲汤食材",
+  "specs": [],
+  "title": "涝河桥 供港宁夏滩羊 原切羊杂净重1斤/袋 火锅煲汤食材",
+  "ids": [
+   "187536374"
+  ],
+  "low": 23.03,
+  "low_date": "2026-12-10",
+  "high": 23.03,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187536374/",
+  "mall": "京东",
+  "category": "食品生鲜",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p2/",
+  "last_price": 23.03,
+  "last_origin": null,
+  "low_disc": null
+ },
+ "H:359b2587925e3732": {
+  "norm": "百草味猪肉脯100g",
+  "specs": [
+   [
+    "100",
+    "g"
+   ]
+  ],
+  "title": "88VIP、今日必买：百草味 猪肉脯100g",
+  "ids": [
+   "187521773"
+  ],
+  "low": 2.45,
+  "low_date": "2026-12-10",
+  "high": 2.45,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187521773/",
+  "mall": "天猫超市",
+  "category": "食品生鲜",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p2/",
+  "last_price": 2.45,
+  "last_origin": 10.9,
+  "low_disc": 22.5
+ },
+ "H:d33553775da53cbd": {
+  "norm": "兰思诺羊毛脂润唇膏防干裂滋润保湿补水护唇膏7g支",
+  "specs": [
+   [
+    "7",
+    "g"
+   ]
+  ],
+  "title": "兰思诺 羊毛脂润唇膏 防干裂滋润保湿补水护唇膏 7g/支",
+  "ids": [
+   "187568011"
+  ],
+  "low": 2.96,
+  "low_date": "2026-12-10",
+  "high": 2.96,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187568011/",
+  "mall": "京东",
+  "category": "其他",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p2/",
+  "last_price": 2.96,
+  "last_origin": 12.9,
+  "low_disc": 22.9
+ },
+ "H:b654f67c5172b009": {
+  "norm": "悦鲜活鲜牛奶260ml4瓶原生高钙巴氏杀菌乳低温鲜奶",
+  "specs": [
+   [
+    "260",
+    "ml"
+   ],
+   [
+    "4",
+    "瓶"
+   ]
+  ],
+  "title": "悦鲜活 鲜牛奶 260ml*4瓶 原生高钙巴氏杀菌乳 低温鲜奶",
+  "ids": [
+   "187581258"
+  ],
+  "low": 9.34,
+  "low_date": "2026-12-10",
+  "high": 9.34,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187581258/",
+  "mall": "京东",
+  "category": "食品生鲜",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p2/",
+  "last_price": 9.34,
+  "last_origin": null,
+  "low_disc": null
+ },
+ "H:c20ea50f559d302f": {
+  "norm": "习酒贵州习酒白酒窖藏1988礼盒装500ml2瓶53度",
+  "specs": [
+   [
+    "2",
+    "瓶"
+   ],
+   [
+    "500",
+    "ml"
+   ]
+  ],
+  "title": "今日必买：习酒 贵州习酒白酒窖藏1988礼盒装500ml*2瓶53度",
+  "ids": [
+   "187575837"
+  ],
+  "low": 604.5,
+  "low_date": "2026-12-10",
+  "high": 604.5,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187575837/",
+  "mall": "天猫超市",
+  "category": "酒类",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p3/",
+  "last_price": 604.5,
+  "last_origin": 999.0,
+  "low_disc": 60.5
+ },
+ "H:f9bf8742d0a887fd": {
+  "norm": "智利现货智利Santina进口车厘子净重5斤彩箱礼盒装单果J级2628mm",
+  "specs": [],
+  "title": "智利 现货！智利Santina进口车厘子 净重5斤彩箱礼盒装 单果J级26-28mm",
+  "ids": [
+   "187569710"
+  ],
+  "low": 109.82,
+  "low_date": "2026-12-10",
+  "high": 109.82,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187569710/",
+  "mall": "京东",
+  "category": "其他",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p3/",
+  "last_price": 109.82,
+  "last_origin": null,
+  "low_disc": null
+ },
+ "H:f0fded3d258aaee1": {
+  "norm": "京农超陕西红富士苹果水果9斤铂金果产地直发",
+  "specs": [],
+  "title": "京农超 陕西红富士苹果水果 9斤铂金果 产地直发",
+  "ids": [
+   "187572429"
+  ],
+  "low": 19.8,
+  "low_date": "2026-12-10",
+  "high": 19.8,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187572429/",
+  "mall": "京东",
+  "category": "食品生鲜",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p3/",
+  "last_price": 19.8,
+  "last_origin": null,
+  "low_disc": null
+ },
+ "H:57f8898882a1d535": {
+  "norm": "大庄园甄选内蒙乌珠穆沁羔羊原切去骨腿肉净重1斤",
+  "specs": [],
+  "title": "大庄园 甄选 内蒙乌珠穆沁羔羊原切去骨腿肉净重1斤",
+  "ids": [
+   "187572954"
+  ],
+  "low": 47.92,
+  "low_date": "2026-12-10",
+  "high": 47.92,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187572954/",
+  "mall": "京东",
+  "category": "食品生鲜",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p3/",
+  "last_price": 47.92,
+  "last_origin": 59.9,
+  "low_disc": 80.0
+ },
+ "H:607e40499b837de5": {
+  "norm": "科尔沁手撕风干牛肉干500g",
+  "specs": [
+   [
+    "500",
+    "g"
+   ]
+  ],
+  "title": "科尔沁 手撕风干牛肉干500g",
+  "ids": [
+   "187510623"
+  ],
+  "low": 56.75,
+  "low_date": "2026-12-10",
+  "high": 56.75,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187510623/",
+  "mall": "天猫精选",
+  "category": "食品生鲜",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p3/",
+  "last_price": 56.75,
+  "last_origin": 178.9,
+  "low_disc": 31.7
+ },
+ "H:3a4e489a4f11bf44": {
+  "norm": "小米电视SPro75英寸MiniLED2026广视角低反屏2304分区高刷18",
+  "specs": [],
+  "title": "小米 电视S Pro 75英寸 MiniLED 2026广视角低反屏2304分区高刷18",
+  "ids": [
+   "187581697"
+  ],
+  "low": 3695.59,
+  "low_date": "2026-12-10",
+  "high": 3695.59,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187581697/",
+  "mall": "天猫精选",
+  "category": "食品生鲜",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p3/",
+  "last_price": 3695.59,
+  "last_origin": 9299.0,
+  "low_disc": 39.7
+ },
+ "H:ba10cb754d00ca41": {
+  "norm": "茱蒂丝马来西亚进口乳酪夹心芝士饼干89g2袋",
+  "specs": [
+   [
+    "2",
+    "袋"
+   ],
+   [
+    "89",
+    "g"
+   ]
+  ],
+  "title": "茱蒂丝 马来西亚进口 乳酪夹心芝士饼干 89g*2袋",
+  "ids": [
+   "187504383"
+  ],
+  "low": 9.8,
+  "low_date": "2026-12-10",
+  "high": 9.8,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187504383/",
+  "mall": "天猫精选",
+  "category": "食品生鲜",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p3/",
+  "last_price": 9.8,
+  "last_origin": 16.9,
+  "low_disc": 58.0
+ },
+ "H:72ddbf6ed0886fca": {
+  "norm": "哥伦比亚全天候防水冲锋衣HikingOmniTech防水防风XE5743",
+  "specs": [],
+  "title": "哥伦比亚 全天候防水冲锋衣 Hiking Omni-Tech防水防风 XE5743",
+  "ids": [
+   "187572637"
+  ],
+  "low": 384.78,
+  "low_date": "2026-12-10",
+  "high": 384.78,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187572637/",
+  "mall": "天猫精选",
+  "category": "其他",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p3/",
+  "last_price": 384.78,
+  "last_origin": 999.0,
+  "low_disc": 38.5
+ },
+ "H:5ae51fce06321871": {
+  "norm": "清风史低清风抽纸丝柔4层100抽40包纸卫生纸婴儿抽纸整箱",
+  "specs": [
+   [
+    "100",
+    "抽"
+   ],
+   [
+    "40",
+    "包"
+   ]
+  ],
+  "title": "清风 史低！清风抽纸 丝柔4层100抽*40包 纸卫生纸 婴儿抽纸 整箱",
+  "ids": [
+   "187574223"
+  ],
+  "low": 21.1,
+  "low_date": "2026-12-10",
+  "high": 21.1,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187574223/",
+  "mall": "京东",
+  "category": "日用百货",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p3/",
+  "last_price": 21.1,
+  "last_origin": 59.9,
+  "low_disc": 35.2
+ },
+ "H:7422447837c79e0d": {
+  "norm": "布衣传说男款含棉加绒加厚小锥裤休闲牛仔裤",
+  "specs": [],
+  "title": "布衣传说 男款含棉加绒加厚小锥裤休闲牛仔裤",
+  "ids": [
+   "187573054"
+  ],
+  "low": 69.0,
+  "low_date": "2026-12-10",
+  "high": 69.0,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187573054/",
+  "mall": "京东",
+  "category": "其他",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p4/",
+  "last_price": 69.0,
+  "last_origin": 149.0,
+  "low_disc": 46.3
+ },
+ "H:2928ff50fa02ca9a": {
+  "norm": "雀巢美禄MILO运动力量饼干经典巧克力味108g",
+  "specs": [
+   [
+    "108",
+    "g"
+   ]
+  ],
+  "title": "88VIP：雀巢美禄 MILO运动力量饼干经典巧克力味 108g",
+  "ids": [
+   "187451092"
+  ],
+  "low": 1.07,
+  "low_date": "2026-12-10",
+  "high": 1.07,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187451092/",
+  "mall": "天猫超市",
+  "category": "食品生鲜",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p4/",
+  "last_price": 1.07,
+  "last_origin": 15.9,
+  "low_disc": 6.7
+ },
+ "H:945de4989a04a17f": {
+  "norm": "老四川五香牛肉干麻辣共500g",
+  "specs": [
+   [
+    "500",
+    "g"
+   ]
+  ],
+  "title": "老四川 五香牛肉干＋麻辣 共500g",
+  "ids": [
+   "187490744"
+  ],
+  "low": 49.9,
+  "low_date": "2026-12-10",
+  "high": 49.9,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187490744/",
+  "mall": "京东",
+  "category": "食品生鲜",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p4/",
+  "last_price": 49.9,
+  "last_origin": 99.9,
+  "low_disc": 49.9
+ },
+ "H:26d04654d12a76b7": {
+  "norm": "MOMO棉拖鞋加绒包跟踩屎感保暖秋情侣款黑色3D毛拖",
+  "specs": [],
+  "title": "MOMO 棉拖鞋 加绒包跟踩屎感保暖秋情侣款 黑色-3D毛拖",
+  "ids": [
+   "187569748"
+  ],
+  "low": 14.9,
+  "low_date": "2026-12-10",
+  "high": 14.9,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187569748/",
+  "mall": "京东",
+  "category": "日用百货",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p4/",
+  "last_price": 14.9,
+  "last_origin": 29.9,
+  "low_disc": 49.8
+ },
+ "H:a767e24a08939a6a": {
+  "norm": "雅戈尔100纯羊毛男士羊毛衫",
+  "specs": [],
+  "title": "雅戈尔 100%纯羊毛男士羊毛衫",
+  "ids": [
+   "187572839"
+  ],
+  "low": 159.45,
+  "low_date": "2026-12-10",
+  "high": 159.45,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187572839/",
+  "mall": "京东",
+  "category": "其他",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p4/",
+  "last_price": 159.45,
+  "last_origin": 599.0,
+  "low_disc": 26.6
+ },
+ "H:90dbbace6f2e73fe": {
+  "norm": "特美刻保温杯女生咖啡杯吸管杯子便捷随行生日礼物送男女朋友",
+  "specs": [],
+  "title": "特美刻 保温杯女生咖啡杯吸管杯子便捷随行生日礼物送男女朋友",
+  "ids": [
+   "187569975"
+  ],
+  "low": 39.0,
+  "low_date": "2026-12-10",
+  "high": 39.0,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187569975/",
+  "mall": "京东",
+  "category": "日用百货",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p4/",
+  "last_price": 39.0,
+  "last_origin": 169.0,
+  "low_disc": 23.1
+ },
+ "H:8245d4a1c6ed5fe4": {
+  "norm": "格力高赞萌露比Loopy正版联名礼盒229g送冰箱贴",
+  "specs": [
+   [
+    "229",
+    "g"
+   ]
+  ],
+  "title": "格力高 赞萌露比Loopy正版联名礼盒229g（送冰箱贴）",
+  "ids": [
+   "187438975"
+  ],
+  "low": 19.9,
+  "low_date": "2026-12-10",
+  "high": 19.9,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187438975/",
+  "mall": "京东",
+  "category": "家用电器",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p4/",
+  "last_price": 19.9,
+  "last_origin": 39.9,
+  "low_disc": 49.9
+ },
+ "H:b9dc09a4b74410b3": {
+  "norm": "熊猫10点开始熊猫户外男女同款羽绒服",
+  "specs": [],
+  "title": "熊猫 10 点开始：熊猫户外男女同款羽绒服",
+  "ids": [
+   "187569873"
+  ],
+  "low": 199.9,
+  "low_date": "2026-12-10",
+  "high": 199.9,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187569873/",
+  "mall": "天猫精选",
+  "category": "其他",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p4/",
+  "last_price": 199.9,
+  "last_origin": 839.0,
+  "low_disc": 23.8
+ },
+ "H:5fafd6b948522771": {
+  "norm": "王小卤虎皮凤爪225g2袋红油麻辣味豉汁味",
+  "specs": [
+   [
+    "2",
+    "袋"
+   ],
+   [
+    "225",
+    "g"
+   ]
+  ],
+  "title": "王小卤 虎皮凤爪225g×2袋 红油麻辣味+豉汁味",
+  "ids": [
+   "187425464"
+  ],
+  "low": 21.9,
+  "low_date": "2026-12-10",
+  "high": 21.9,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187425464/",
+  "mall": "京东",
+  "category": "其他",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p4/",
+  "last_price": 21.9,
+  "last_origin": 59.9,
+  "low_disc": 36.6
+ },
+ "H:fa2d7307dac3c88a": {
+  "norm": "伊利金典38g乳蛋白鲜活纯牛奶250ml3瓶",
+  "specs": [
+   [
+    "250",
+    "ml"
+   ],
+   [
+    "3",
+    "瓶"
+   ],
+   [
+    "38",
+    "g"
+   ]
+  ],
+  "title": "伊利 金典 3.8g乳蛋白鲜活纯牛奶 250ml*3瓶",
+  "ids": [
+   "187574360"
+  ],
+  "low": 5.9,
+  "low_date": "2026-12-10",
+  "high": 5.9,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187574360/",
+  "mall": "京东",
+  "category": "食品生鲜",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p4/",
+  "last_price": 5.9,
+  "last_origin": 20.9,
+  "low_disc": 28.2
+ },
+ "H:6313d55f876d3b12": {
+  "norm": "好丽友呀土豆薯条里脊牛排味70g",
+  "specs": [
+   [
+    "70",
+    "g"
+   ]
+  ],
+  "title": "好丽友 呀！土豆 薯条 里脊牛排味 70g",
+  "ids": [
+   "187548971"
+  ],
+  "low": 3.0,
+  "low_date": "2026-12-10",
+  "high": 3.0,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187548971/",
+  "mall": "京东",
+  "category": "食品生鲜",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p5/",
+  "last_price": 3.0,
+  "last_origin": 5.9,
+  "low_disc": 50.8
+ },
+ "H:10a7bd899613516f": {
+  "norm": "哥伦比亚男子抓绒衣AE3039",
+  "specs": [],
+  "title": "哥伦比亚 男子抓绒衣 AE3039",
+  "ids": [
+   "187579343"
+  ],
+  "low": 185.51,
+  "low_date": "2026-12-10",
+  "high": 185.51,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187579343/",
+  "mall": "天猫精选",
+  "category": "其他",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p5/",
+  "last_price": 185.51,
+  "last_origin": null,
+  "low_disc": null
+ },
+ "H:bf494a77820a97d3": {
+  "norm": "佳农烟台红富士苹果净重10斤一级果单果重160g",
+  "specs": [
+   [
+    "160",
+    "g"
+   ]
+  ],
+  "title": "佳农 烟台红富士苹果 净重10斤 一级果 单果重160g+",
+  "ids": [
+   "187579683"
+  ],
+  "low": 35.7,
+  "low_date": "2026-12-10",
+  "high": 35.7,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187579683/",
+  "mall": "京东",
+  "category": "食品生鲜",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p5/",
+  "last_price": 35.7,
+  "last_origin": null,
+  "low_disc": null
+ },
+ "H:0ebaad5e4d596165": {
+  "norm": "月盛斋原切牛肋排净重4斤新鲜烧烤炖煮食材源头直发",
+  "specs": [],
+  "title": "月盛斋 原切牛肋排净重4斤 新鲜烧烤炖煮食材 源头直发",
+  "ids": [
+   "187572462"
+  ],
+  "low": 99.9,
+  "low_date": "2026-12-10",
+  "high": 99.9,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187572462/",
+  "mall": "京东",
+  "category": "其他",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p5/",
+  "last_price": 99.9,
+  "last_origin": 149.9,
+  "low_disc": 66.6
+ },
+ "H:ef52ecc03f80d097": {
+  "norm": "绿满堂黄山毛峰2026年特级绿茶120克60g2罐送礼品袋",
+  "specs": [
+   [
+    "120",
+    "克"
+   ],
+   [
+    "2",
+    "罐"
+   ],
+   [
+    "60",
+    "g"
+   ]
+  ],
+  "title": "绿满堂 黄山毛峰 2026年特级绿茶120克（60g*2罐）送礼品袋",
+  "ids": [
+   "187557433",
+   "187557230"
+  ],
+  "low": 64.0,
+  "low_date": "2026-12-10",
+  "high": 64.0,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 2,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187557230/",
+  "mall": "京东",
+  "category": "食品生鲜",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p5/",
+  "last_price": 64.0,
+  "last_origin": 89.0,
+  "low_disc": 71.9
+ },
+ "H:f4276b647f5c1597": {
+  "norm": "水星家纺60支长绒棉贡缎四件套可莎蜜儿蓝18米床床单款",
+  "specs": [
+   [
+    "60",
+    "支"
+   ]
+  ],
+  "title": "水星家纺 60支长绒棉贡缎四件套 可莎蜜儿蓝 1.8米床 床单款",
+  "ids": [
+   "187570929"
+  ],
+  "low": 182.0,
+  "low_date": "2026-12-10",
+  "high": 182.0,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187570929/",
+  "mall": "京东",
+  "category": "日用百货",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p5/",
+  "last_price": 182.0,
+  "last_origin": 364.0,
+  "low_disc": 50.0
+ },
+ "H:7f757ff4827cc817": {
+  "norm": "五芳斋粽子礼盒五芳福禧2共960g",
+  "specs": [
+   [
+    "960",
+    "g"
+   ]
+  ],
+  "title": "五芳斋 粽子礼盒 五芳福禧*2 共960g",
+  "ids": [
+   "187495132"
+  ],
+  "low": 16.29,
+  "low_date": "2026-12-10",
+  "high": 16.29,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187495132/",
+  "mall": "京东",
+  "category": "食品生鲜",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p5/",
+  "last_price": 16.29,
+  "last_origin": null,
+  "low_disc": null
+ },
+ "H:4fa32c2f032fed21": {
+  "norm": "三全火锅食材夹心蟹排120g任选10件",
+  "specs": [
+   [
+    "10",
+    "件"
+   ],
+   [
+    "120",
+    "g"
+   ]
+  ],
+  "title": "三全 火锅食材 夹心蟹排120g（任选10件）",
+  "ids": [
+   "187573812"
+  ],
+  "low": 3.99,
+  "low_date": "2026-12-10",
+  "high": 3.99,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187573812/",
+  "mall": "京东",
+  "category": "食品生鲜",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p5/",
+  "last_price": 3.99,
+  "last_origin": 12.99,
+  "low_disc": 30.7
+ },
+ "H:36e8bc1546b6aa58": {
+  "norm": "泓一草原鲜乳大饼牛奶味500g盒装饼干",
+  "specs": [
+   [
+    "500",
+    "g"
+   ]
+  ],
+  "title": "泓一 草原鲜乳大饼 牛奶味 500g 盒装饼干",
+  "ids": [
+   "187434104"
+  ],
+  "low": 6.74,
+  "low_date": "2026-12-10",
+  "high": 6.74,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187434104/",
+  "mall": "京东",
+  "category": "食品生鲜",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p5/",
+  "last_price": 6.74,
+  "last_origin": null,
+  "low_disc": null
+ },
+ "H:1006dfeea059a8cd": {
+  "norm": "格兰仕G80F20CSPX820L机械式微波炉",
+  "specs": [
+   [
+    "820",
+    "l"
+   ]
+  ],
+  "title": "格兰仕 G80F20CSP-X8 20L 机械式微波炉",
+  "ids": [
+   "187572929"
+  ],
+  "low": 163.5,
+  "low_date": "2026-12-10",
+  "high": 163.5,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187572929/",
+  "mall": "拼多多",
+  "category": "家用电器",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p5/",
+  "last_price": 163.5,
+  "last_origin": 255.99,
+  "low_disc": 63.9
+ },
+ "H:575bc1d7be10f23d": {
+  "norm": "骆驼全地形夹克三防外套男女同款秋季新款加绒户外防风防水登山服",
+  "specs": [],
+  "title": "骆驼 全地形夹克三防外套男女同款秋季新款加绒户外防风防水登山服",
+  "ids": [
+   "187571773"
+  ],
+  "low": 148.42,
+  "low_date": "2026-12-10",
+  "high": 148.42,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187571773/",
+  "mall": "天猫精选",
+  "category": "其他",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p5/",
+  "last_price": 148.42,
+  "last_origin": 439.0,
+  "low_disc": 33.8
+ },
+ "H:ce558091515df563": {
+  "norm": "蒙牛酸酸乳草莓味味250ml24包",
+  "specs": [
+   [
+    "24",
+    "包"
+   ],
+   [
+    "250",
+    "ml"
+   ]
+  ],
+  "title": "淘金币可用：蒙牛 酸酸乳草莓味味250ml*24包",
+  "ids": [
+   "187571785"
+  ],
+  "low": 15.07,
+  "low_date": "2026-12-10",
+  "high": 15.07,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "hits": 1,
+  "push_date": null,
+  "push_price": null,
+  "url": "https://www.smzdm.com/p/187571785/",
+  "mall": "天猫超市",
+  "category": "食品生鲜",
+  "feed_url": "https://faxian.smzdm.com/h3s0t0f0c0p5/",
+  "last_price": 15.07,
+  "last_origin": 99.0,
+  "low_disc": 15.2
  }
 }

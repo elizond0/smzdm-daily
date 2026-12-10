@@ -1,20 +1,6 @@
 [
  {
   "date": "2026-11-14",
-  "time": "11:12",
-  "status": "ok",
-  "pushed": false,
-  "note": "推送已停用，仅更新日报",
-  "source": 67,
-  "requests": 5,
-  "blocked": false,
-  "hot": 10,
-  "feed": 20,
-  "catalog": 2315,
-  "min_disc": "35"
- },
- {
-  "date": "2026-11-14",
   "time": "19:27",
   "status": "ok",
   "pushed": false,
@@ -837,6 +823,20 @@
   "hot": 10,
   "feed": 20,
   "catalog": 3875,
+  "min_disc": "35"
+ },
+ {
+  "date": "2026-12-10",
+  "time": "08:03",
+  "status": "ok",
+  "pushed": false,
+  "note": "推送已停用，仅更新日报",
+  "source": 80,
+  "requests": 5,
+  "blocked": false,
+  "hot": 10,
+  "feed": 20,
+  "catalog": 3914,
   "min_disc": "35"
  }
 ]
