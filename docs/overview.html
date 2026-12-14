@@ -26,6 +26,11 @@ td{padding:9px 10px;border-bottom:1px solid #f2f3f5;font-size:13px}
 tr:last-child td{border-bottom:0}
 tbody tr:hover td{background:#fcfcfd}
 .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+/* 对齐辅助线（仅桌面表格）：表头与明细行按列加淡色竖线，便于核对每列内容落在同一列。
+   列宽由同一张表共享，竖线只做视觉参照，不改变布局；手机端表格转块级，不显示。 */
+@media (min-width:701px){
+  thead th:not(:last-child), tr.day-detail td:not(:last-child){border-right:1px solid #e3e6ea}
+}
 .badge{display:inline-block;padding:1px 7px;border-radius:3px;font-size:11px;
   border:1px solid;white-space:nowrap}
 .b-ok{background:#e9f6ee;color:#1a7f42;border-color:#c9e8d4}
@@ -93,8 +98,8 @@ a:hover{text-decoration:underline}
 </div>
 
 
-<footer class="page-foot" data-build="2026-12-14 13:08">
-  页面版本 2026-12-14 13:08　·　<a href="./index.html">返回日报</a> · <a href="./overview.html">运行概览</a>
+<footer class="page-foot" data-build="2026-12-14 15:18">
+  页面版本 2026-12-14 15:18　·　<a href="./index.html">返回日报</a> · <a href="./overview.html">运行概览</a>
 </footer>
 
 <script>
@@ -205,7 +210,12 @@ function drawList(rows) {
   const table = el('table');
   const thead = el('thead');
   const tr = el('tr');
-  ['时间', '状态', '数据源', '折扣榜', '好价榜', '商品库', '备注'].forEach(h => tr.appendChild(el('th', null, h)));
+  // 表头与数据行必须逐列同对齐方式：数据源/折扣榜/好价榜/商品库是数字列，
+  // 数据单元格带 .num（右对齐），表头也要带 .num，否则表头左、数据右，视觉上整列错位。
+  // 顺序与数据行严格一致：时间 状态 数据源 折扣榜 好价榜 商品库 备注。
+  [['时间', null], ['状态', null], ['数据源', 'num'], ['折扣榜', 'num'],
+   ['好价榜', 'num'], ['商品库', 'num'], ['备注', null]]
+    .forEach(([h, cls]) => tr.appendChild(el('th', cls, h)));
   thead.appendChild(tr);
   table.appendChild(thead);
 
