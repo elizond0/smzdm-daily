@@ -1134,6 +1134,43 @@ def render_html(hot: list[dict], passed: list[dict], meta: dict) -> str:
     return _fill(tpl, values)
 
 
+def sync_overview_build_stamp(stamp: str) -> None:
+    """§B5.11：把构建戳同步到运行概览页，保证与日报页「页面版本」同源。
+
+    日报页的 build_at 由 meta 注入模板；overview.html 是独立静态文件，
+    不同步就会漂移（曾出现日报 07:18、概览 10:27）。这里用同一个 stamp
+    一处注入两页，不改其它任何内容。文件不存在或结构不匹配时静默跳过，
+    不影响主流程——本地跑 daily.py 通常没有 docs/ 目录。
+    """
+    ov = DOCS / "overview.html"
+    try:
+        text = ov.read_text(encoding="utf-8")
+    except OSError:
+        return
+
+    count = 0
+
+    def sub_data(mm):
+        nonlocal count
+        count += 1
+        return mm.group(1) + stamp + mm.group(2)
+
+    def sub_text(mm):
+        nonlocal count
+        count += 1
+        return mm.group(1) + stamp
+
+    out = re.sub(r'(data-build=")[^"]*(")', sub_data, text, count=1)
+    out = re.sub(r'(页面版本\s*)\d{4}-\d{2}-\d{2} \d{2}:\d{2}', sub_text, out, count=1)
+    if count != 2 or out == text:
+        return
+    try:
+        ov.write_text(out, encoding="utf-8")
+        log(f"运行概览页版本日期已同步：{stamp}")
+    except OSError as e:
+        log(f"运行概览页版本同步失败：{type(e).__name__}: {e}")
+
+
 def render_push(hot: list[dict], meta: dict) -> tuple[str, str]:
     """Server酱：简短摘要 + 日报网页链接，手机上点开就能看完整榜单。"""
     date = datetime.now().strftime("%m-%d")
@@ -1334,6 +1371,8 @@ def main() -> int:
     report = REPORTS / f"{now:%Y-%m-%d}.html"
     report.write_text(render_html(hot, passed, meta), encoding="utf-8")
     log(f"报表已生成 {report}")
+    # §B5.11：同一个 build_at 一处注入两页，日报页与运行概览页版本日期恒同源
+    sync_overview_build_stamp(meta["build_at"])
 
     log(f"数据源 {meta['scanned']} 条 → 好价榜 {min(len(passed), feed_limit)} 条，"
         f"折扣榜 {len(hot)} 条")
