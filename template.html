@@ -106,6 +106,10 @@ h1::after{content:"";display:none}
   font-size:13px;color:var(--ink-3);margin-bottom:24px;line-height:1.85;
   box-shadow:var(--shadow-s)}
 .funnel b{color:var(--brand);font-weight:650}
+/* 【2026-12-14】抓取时点上移到数据源漏斗下一行，首屏即可判断是否最新数据。
+ * 负 margin 抵消 .funnel 的下间距，视觉上贴近漏斗又不重叠；左右 padding 与漏斗对齐。 */
+.fetch-meta{color:var(--ink-3);font-size:12.5px;line-height:1.7;margin:-14px 0 22px;padding:0 16px}
+.fetch-meta .ft-time{color:var(--brand);font-weight:650;font-variant-numeric:tabular-nums}
 
 /* 四宫格统计条。
  * 【v3.16】两处改动，都来自使用者反馈：
@@ -541,6 +545,8 @@ tbody td.idx{position:relative}
 
   .funnel{font-size:12px;padding:10px 12px;line-height:1.9;border-radius:10px;
     word-break:break-word;margin-bottom:15px;color:var(--ink-3)}
+  /* 抓取行跟随漏斗：手机上缩短间距、允许长串换行，左右与漏斗对齐 */
+  .fetch-meta{font-size:11.5px;margin:-7px 0 18px;padding:0 3px;word-break:break-word}
   .warn{font-size:12.5px;padding:10px 12px;border-radius:10px;margin-bottom:12px}
 
   /* 分节标题：折叠按钮改到同一行右侧 */
@@ -869,6 +875,7 @@ tbody td.idx{position:relative}
     <div class="stat"><div class="k">最高立省</div><div class="v">{{max_save}}</div></div>
   </div>
   {{funnel}}
+  <div class="fetch-meta">抓取 <span class="ft-time">{{fetched_at}}</span>　请求 {{requests}} 次　来源 smzdm.com（时点快照，价格与库存随时变动）</div>
   <h2 data-sec="hot"><span class="dot"></span><span class="sec-t">折扣榜<b>{{hot_count}}</b>条</span><span class="hint">按折扣力度排序 · 只收 {{min_disc}} 折以内</span><button class="sec-fold" type="button" aria-label="折叠折扣榜" aria-expanded="true"><svg viewBox="0 0 16 16"><path d="M4 6l4 4 4-4"/></svg></button></h2>
   <div class="legend sec-body">
     <span><i class="sw sw-nl"></i>新低 = 比历史最低还低</span>
@@ -882,7 +889,6 @@ tbody td.idx{position:relative}
   <tbody>{{feed_rows}}</tbody></table></div></div>
   </main>
   <footer class="foot">
-    <p class="foot-meta">抓取 {{fetched_at}}　请求 {{requests}} 次　来源 smzdm.com（时点快照，价格与库存随时变动）</p>
     <p>页面版本 {{build_at}}<br>由 daily.py 自动生成 · <a href="./overview.html" style="color:var(--brand);text-decoration:none">运行概览</a> ·
     数据源 {{feed_name}}（全部好价排行榜）·
     仅抓列表页，未访问商品详情页 · 折扣按「现价/原价」计算，原价取自好价流描述，仅供参考。</p>
