@@ -82,7 +82,7 @@ a:hover{text-decoration:underline}
     <div id="chart"></div>
   </div>
   <div class="card">
-    <h2><span class="dot"></span>最近运行</h2>
+    <h2><span class="dot"></span>最近运行<span class="day-count">（最近 10 个日期）</span></h2>
     <div id="list"><div class="muted">加载中…</div></div>
   </div>
 
@@ -93,8 +93,8 @@ a:hover{text-decoration:underline}
 </div>
 
 
-<footer class="page-foot" data-build="2026-12-14 10:00">
-  页面版本 2026-12-14 10:00　·　<a href="./index.html">返回日报</a> · <a href="./overview.html">运行概览</a>
+<footer class="page-foot" data-build="2026-12-14 10:27">
+  页面版本 2026-12-14 10:27　·　<a href="./index.html">返回日报</a> · <a href="./overview.html">运行概览</a>
 </footer>
 
 <script>
@@ -125,7 +125,18 @@ function render(hist) {
     document.getElementById('list').innerHTML = '<div class="muted">还没有运行记录，等第一次云端执行后就会出现。</div>';
     return;
   }
-  const recent = hist.slice(-20).reverse();
+  // 取最近 10 个「日期」的全部记录（而非固定 20 条），让每个折叠行对应一天。
+  // hist 为旧→新且同一天连续，按日期分组后取最后 10 组，展开再倒序（新→旧）。
+  const byDate = [];
+  hist.forEach(r => {
+    const d = r.date || '未知日期';
+    const last = byDate[byDate.length - 1];
+    if (last && last.date === d) last.rows.push(r);
+    else byDate.push({ date: d, rows: [r] });
+  });
+  const recent = [];
+  byDate.slice(-10).forEach(g => g.rows.forEach(r => recent.push(r)));
+  recent.reverse();
 
   const last = hist[hist.length - 1];
   // 运行成功率：只有 failed 算失败。skipped（风控冷却）和
