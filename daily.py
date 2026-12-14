@@ -49,6 +49,12 @@ REPORTS = BUILD / "reports"
 TOAST = BASE / "tools" / "toast.ps1"
 DOCS = BASE / "docs"          # Pages 静态目录；缩略图放 DOCS / "thumbs"
 
+# 页面版本时间（§B5.11）：代表「静态页面最后一次调整」的时间，不是数据抓取时间。
+# 仅当修改 template.html / overview.html / daily.py 中影响页面结构或样式的代码时更新此值；
+# 日常数据抓取只刷新行情数据与 fetched_at（抓取时间），不改变这个页面版本号。
+# 日报页由本常量注入 {{build_at}}，运行概览页由 sync_overview_build_stamp 同步，两页恒同源。
+PAGE_VERSION_AT = "2026-12-14 13:08"
+
 MARK_PUSH = STATE / "last_push.txt"
 MARK_COOL = STATE / "cooldown_until.txt"
 STREAK = STATE / "blocked_streak.txt"
@@ -1339,7 +1345,7 @@ def main() -> int:
         "watch_words": stat.get("watch_words", 0),
         "watch_raw_url": cfg.get("watch", "raw_url", fallback=""),
         "watch_api_url": cfg.get("watch", "api_url", fallback=""),
-        "build_at": datetime.now().strftime("%Y-%m-%d %H:%M"),
+        "build_at": PAGE_VERSION_AT,
         "hot_count": len(hot),
         "feed_count": min(len(passed), feed_limit),
         "catalog_count": len(catalog.records),
