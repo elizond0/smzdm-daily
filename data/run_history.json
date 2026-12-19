@@ -1,20 +1,6 @@
 [
  {
   "date": "2026-12-07",
-  "time": "05:51",
-  "status": "ok",
-  "pushed": false,
-  "note": "推送已停用，仅更新日报",
-  "source": 77,
-  "requests": 5,
-  "blocked": false,
-  "hot": 10,
-  "feed": 20,
-  "catalog": 3742,
-  "min_disc": "35"
- },
- {
-  "date": "2026-12-07",
   "time": "12:16",
   "status": "ok",
   "pushed": false,
@@ -837,6 +823,20 @@
   "hot": 20,
   "feed": 20,
   "catalog": 4775,
+  "min_disc": "35"
+ },
+ {
+  "date": "2026-12-19",
+  "time": "17:19",
+  "status": "ok",
+  "pushed": false,
+  "note": "静默测试，未发送通知",
+  "source": 50,
+  "requests": 5,
+  "blocked": false,
+  "hot": 20,
+  "feed": 20,
+  "catalog": 4791,
   "min_disc": "35"
  }
 ]
