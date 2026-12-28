@@ -1,20 +1,6 @@
 [
  {
   "date": "2026-12-20",
-  "time": "12:19",
-  "status": "ok",
-  "pushed": false,
-  "note": "静默测试，未发送通知",
-  "source": 72,
-  "requests": 5,
-  "blocked": false,
-  "hot": 19,
-  "feed": 20,
-  "catalog": 4889,
-  "min_disc": "35"
- },
- {
-  "date": "2026-12-20",
   "time": "17:19",
   "status": "ok",
   "pushed": false,
@@ -837,6 +823,20 @@
   "hot": 20,
   "feed": 20,
   "catalog": 5661,
+  "min_disc": "35"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "07:19",
+  "status": "ok",
+  "pushed": false,
+  "note": "静默测试，未发送通知",
+  "source": 83,
+  "requests": 5,
+  "blocked": false,
+  "hot": 20,
+  "feed": 20,
+  "catalog": 5687,
   "min_disc": "35"
  }
 ]
